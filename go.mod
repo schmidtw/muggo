@@ -6,7 +6,7 @@ require (
 	fyne.io/fyne/v2 v2.8.3
 	github.com/lusingander/colorpicker v0.7.5
 	github.com/stretchr/testify v1.12.1
-	github.com/xmidt-org/eventor v0.0.0-20230910205925-8ff168bd12ed
+	github.com/xmidt-org/eventor v1.0.52
 	tinygo.org/x/bluetooth v0.17.0
 )
 
